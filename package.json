@@ -1,0 +1,8 @@
+{
+  "name": "lpp-vscode-grammar",
+  "displayName": "L++ TextMate Grammar",
+  "version": "0.1.0",
+  "contributes": {
+    "grammars": [{"scopeName": "source.lpp", "path": "./syntaxes/lpp.tmLanguage.json"}]
+  }
+}
